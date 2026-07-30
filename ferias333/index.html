@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5" />
+    <title>Minhas Férias em 3 Minutos - Vlog da Equipe</title>
+    <meta name="description" content="Vlog de férias da equipe: momentos especiais em 3 minutos. Conheça as histórias de Matheus, Marcelo, Fernando e Isadora." />
+    <meta name="theme-color" content="#2563EB" />
+    
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'>
+<rect width='512' height='512' rx='100' fill='white'/>
+<path d='M70 160H230L190 210H120L70 160ZM282 160H442L392 210H322L282 160ZM220 210L256 170L292 210H220ZM170 260L256 180L342 260H290V390H220V260H170Z' 
+fill='black'/>
+</svg>" />
+
+<link rel="apple-touch-icon" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'>
+<rect width='512' height='512' rx='100' fill='white'/>
+<path d='M70 160H230L190 210H120L70 160ZM282 160H442L392 210H322L282 160ZM220 210L256 170L292 210H220ZM170 260L256 180L342 260H290V390H220V260H170Z'
+fill='black'/>
+</svg>" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!-- ====== LOADER ====== -->
+    <div id="loader" aria-hidden="true">
+        <div class="loader-spinner"></div>
+        <p>Carregando memórias...</p>
+    </div>
+
+    <!-- ====== HEADER ====== -->
+    <header id="header" role="banner">
+        <div class="container header-flex">
+            <div class="logo-area">
+                <a href="#hero" aria-label="Página inicial">
+                    <img src="assets/quarteto.jpeg"Logo Férias Vlog" class="logo-img" />
+                    <span class="logo-text">Férias<span>Vlog</span></span>
+                </a>
+            </div>
+            
+            <nav id="nav" role="navigation" aria-label="Menu principal">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#hero" class="active">Início</a></li>
+                    <li><a href="#video">Vídeo</a></li>
+                    <li><a href="#integrantes">Integrantes</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeBtn" aria-label="Alternar tema claro/escuro">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====== MAIN CONTENT ====== -->
+    <main>
+        <!-- ====== HERO ====== -->
+        <section id="hero" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="hero-title fade-in">Minhas Férias em <span>3 Minutos</span></h1>
+                <p class="hero-sub fade-in">Uma coleção de momentos especiais compartilhados pela nossa equipe.</p>
+                <div class="hero-team fade-in">
+                    <span>👨‍💻 Matheus</span>
+                    <span>👨‍💻 Marcelo</span>
+                    <span>👨‍🎨 Fernando</span>
+                    <span>👩‍💻 Isadora</span>
+                </div>  
+                <a href="#video" class="btn-primary hero-btn fade-in">
+                    <span>▶</span> Assistir ao vídeo
+                </a>
+            </div>
+        </section>
+
+        <!-- ====== SOBRE O PROJETO ====== -->
+        <section id="sobre" class="section sobre">
+            <div class="container">
+                <h2 class="section-title">Sobre o <span>Projeto</span></h2>
+                <div class="sobre-grid">
+                    <article class="sobre-card">
+                        <span class="sobre-icon">🎥</span>
+                        <h3>Vlog Coletivo</h3>
+                        <p>Um vídeo de 3 minutos que captura a essência das férias de cada integrante, unindo histórias e paisagens inesquecíveis.</p>
+                    </article>
+                    <article class="sobre-card">
+                        <span class="sobre-icon">🖥️</span>
+                        <h3>Desenvolvimento Web</h3>
+                        <p>HTML5, CSS3 e JavaScript puro, sem frameworks. Design responsivo, performance otimizada e acessibilidade garantida.</p>
+                    </article>
+                    <article class="sobre-card">
+                        <span class="sobre-icon">🤝</span>
+                        <h3>Trabalho em Equipe</h3>
+                        <p>Planejamento, gravação, edição e codificação em colaboração, com identidade visual própria e criativa.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+       <!-- ====== VÍDEO ====== -->
+<section id="video" class="section video-section">
+    <div class="container">
+        <h2 class="section-title">Nossa História em <span>3 Minutos</span></h2>
+        <div class="video-wrapper">
+            <iframe 
+                width="560" 
+                height="315" 
+                src="https://www.youtube.com/embed/jIzoSz1Vsk0" 
+                title="Vlog de Férias - Minhas Férias em 3 Minutos" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen>
+            </iframe>
+        </div>
+        <p class="video-desc">📽️ Um resumo emocionante das nossas férias — compartilhando risos, paisagens e descobertas.</p>
+    </div>
+</section>
+
+        <!-- ====== INTEGRANTES - CARDS SIMPLIFICADOS ====== -->
+        <section id="integrantes" class="section integrantes">
+            <div class="container">
+                <h2 class="section-title">Nossos <span>Integrantes</span></h2>
+                <div class="cards-grid cards-simplified">
+                    <!-- Integrante 1: Matheus -->
+<article class="card integrante-card-simple">
+    <div class="card-image-wrapper">
+        <img src="assets/WhatsApp Image 2026-07-30 at 15.17.32.jpeg" alt="Matheus Militino" loading="lazy" />
+        <div class="card-overlay">
+            <span class="card-emoji">👨‍💻</span>
+        </div>
+    </div>
+    <h3>Matheus Militino</h3>
+    <p class="card-role">🎨 Programador & Designer</p>
+</article>
+
+<!-- Integrante 2: Marcelo -->
+<article class="card integrante-card-simple">
+    <div class="card-image-wrapper">
+        <img src="assets/WhatsApp Image 2026-07-30 at 13.46.19.jpeg" alt="Marcelo Kneip" loading="lazy" />
+        <div class="card-overlay">
+            <span class="card-emoji">👨‍💻</span>
+        </div>
+    </div>
+    <h3>Marcelo Kneip</h3>
+    <p class="card-role">🧗 Editor & Diretor</p>
+</article>
+
+<!-- Integrante 3: Fernando -->
+<article class="card integrante-card-simple">
+    <div class="card-image-wrapper">
+        <img src="assets/WhatsApp Image 2026-07-30 at 15.14.08.jpeg" alt="Fernando Dantas" loading="lazy" />
+        <div class="card-overlay">
+            <span class="card-emoji">👨‍🎨</span>
+        </div>
+    </div>
+    <h3>Fernando Dantas</h3>
+    <p class="card-role">📸 Editor & Produtor</p>
+</article>
+
+<!-- Integrante 4: Isadora -->
+<article class="card integrante-card-simple">
+    <div class="card-image-wrapper">
+        <img src="assets/WhatsApp Image 2026-07-30 at 11.30.57.jpeg" alt="Isadora Comerge" loading="lazy" />
+        <div class="card-overlay">
+            <span class="card-emoji">👩‍💻</span>
+        </div>
+    </div>
+    <h3>Isadora Comerge</h3>
+    <p class="card-role">📸 Fotógrafa & Revisadora</p>
+</article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== GALERIA ====== -->
+        <section id="galeria" class="section galeria">
+            <div class="container">
+                <h2 class="section-title">Galeria de <span>Fotos</span></h2>
+                <div class="galeria-grid" id="galeriaGrid">
+                    <!-- As imagens serão inseridas via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== CONTATO ====== -->
+        <section id="contato" class="section contato">
+            <div class="container">
+                <h2 class="section-title">Entre em <span>Contato</span></h2>
+                <div class="contato-box">
+                    <div class="contato-info">
+                        <h3>🌟 Equipe Férias Vlog</h3>
+                        <p>Curso: Desenvolvimento Web</p>
+                        <p>Instituição: IFCE - Campus Fortaleza</p>
+                        <p>Disciplina: Desenvolvimento Web I</p>
+                        <p>Ano: 2026</p>
+                    </div>
+                    
+                    <!-- ====== BOTÕES SOCIAIS COM DROPDOWN ====== -->
+                    <div class="social-buttons">
+                       <!-- GitHub Dropdown -->
+<div class="dropdown-wrapper">
+    <button class="btn-social dropdown-btn" data-dropdown="github">
+        <span>🐙</span> GitHub
+        <span class="dropdown-arrow">▼</span>
+    </button>
+    <div class="dropdown-menu" id="dropdown-github">
+        <a href="#" class="dropdown-item" data-social="github" data-member="matheus">👨‍💻 Matheus Militino</a>
+        <a href="#" class="dropdown-item" data-social="github" data-member="marcelo">👨‍💻 Marcelo Kneip</a>
+        <a href="#" class="dropdown-item" data-social="github" data-member="fernando">👨‍🎨 Fernando Dantas</a>
+        <a href="#" class="dropdown-item" data-social="github" data-member="isadora">👩‍💻 Isadora Comerge</a>
+    </div>
+</div>
+
+<!-- LinkedIn Dropdown -->
+<div class="dropdown-wrapper">
+    <button class="btn-social dropdown-btn" data-dropdown="linkedin">
+        <span>🔗</span> LinkedIn
+        <span class="dropdown-arrow">▼</span>
+    </button>
+    <div class="dropdown-menu" id="dropdown-linkedin">
+        <a href="#" class="dropdown-item" data-social="linkedin" data-member="matheus">👨‍💻 Matheus Militino</a>
+        <a href="#" class="dropdown-item" data-social="linkedin" data-member="marcelo">👨‍💻 Marcelo Kneip</a>
+        <a href="#" class="dropdown-item" data-social="linkedin" data-member="fernando">👨‍🎨 Fernando Dantas</a>
+        <a href="#" class="dropdown-item" data-social="linkedin" data-member="isadora">👩‍💻 Isadora Comerge</a>
+    </div>
+</div>
+
+<!-- Instagram Dropdown -->
+<div class="dropdown-wrapper">
+    <button class="btn-social dropdown-btn" data-dropdown="instagram">
+        <span>📷</span> Instagram
+        <span class="dropdown-arrow">▼</span>
+    </button>
+    <div class="dropdown-menu" id="dropdown-instagram">
+        <a href="#" class="dropdown-item" data-social="instagram" data-member="matheus">👨‍💻 Matheus Militino</a>
+        <a href="#" class="dropdown-item" data-social="instagram" data-member="marcelo">👨‍💻 Marcelo Kneip</a>
+        <a href="#" class="dropdown-item" data-social="instagram" data-member="fernando">👨‍🎨 Fernando Dantas</a>
+        <a href="#" class="dropdown-item" data-social="instagram" data-member="isadora">👩‍💻 Isadora Comerge</a>
+    </div>
+</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ====== FOOTER ====== -->
+    <footer id="footer" role="contentinfo">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>🌴</text></svg>" alt="Logo Férias Vlog" class="footer-logo-img" />
+                <span class="logo-text">Férias<span>Vlog</span></span>
+            </div>
+            <p class="footer-team">👥 Matheus · Marcelo · Fernando · Isadora</p>
+            <div class="footer-social">
+                <a href="#" aria-label="GitHub" title="GitHub">🐙</a>
+                <a href="#" aria-label="LinkedIn" title="LinkedIn">🔗</a>
+                <a href="#" aria-label="Instagram" title="Instagram">📷</a>
+                <a href="#" aria-label="YouTube" title="YouTube">▶️</a>
+            </div>
+            <p class="footer-copy">© 2026 Projeto desenvolvido para a disciplina de Desenvolvimento Web</p>
+            <p class="footer-copy small">Todos os direitos reservados 🌴</p>
+        </div>
+    </footer>
+
+    <!-- ====== BOTÃO VOLTAR AO TOPO ====== -->
+    <button id="btnTopo" class="btn-topo" aria-label="Voltar ao topo" title="Voltar ao topo">
+        <span>↑</span>
+    </button>
+
+    <!-- ====== LIGHTBOX ====== -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Fechar lightbox">✕</button>
+        <img id="lightboxImg" src="" alt="Imagem ampliada" />
+        <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+
+    <!-- ====== JAVASCRIPT ====== -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>
